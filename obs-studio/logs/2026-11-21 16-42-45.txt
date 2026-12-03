@@ -1,0 +1,553 @@
+16:42:45.167: Platform: Wayland
+16:42:45.167: CPU Name: Intel(R) Core(TM) Ultra 9 185H
+16:42:45.167: CPU Speed: 4373.625MHz
+16:42:45.167: Physical Cores: 16, Logical Cores: 22
+16:42:45.167: Physical Memory: 31492MB Total, 722MB Free
+16:42:45.167: Kernel Version: Linux 7.3.5-arch1-1
+16:42:45.167: Distribution: "Arch Linux" Unknown
+16:42:45.167: Desktop Environment: Hyprland (Hyprland)
+16:42:45.167: Session Type: wayland
+16:42:45.168: Current Date/Time: 2026-11-21, 16:42:45
+16:42:45.168: Browser Hardware Acceleration: true
+16:42:45.168: Qt Version: 6.12.0 (runtime), 6.12.0 (compiled)
+16:42:45.168: Portable mode: false
+16:42:45.192: OBS 33.0.1 (linux)
+16:42:45.192: ---------------------------------
+16:42:45.193: ---------------------------------
+16:42:45.193: audio settings reset:
+16:42:45.193: 	samples per sec: 48000
+16:42:45.193: 	speakers:        2
+16:42:45.193: 	max buffering:   960 milliseconds
+16:42:45.193: 	buffering type:  dynamically increasing
+16:42:45.194: ---------------------------------
+16:42:45.194: Initializing OpenGL...
+16:42:45.194: Using EGL/Wayland
+16:42:45.230: Initialized EGL 1.5
+16:42:45.243: Loading up OpenGL on adapter Intel Mesa Intel(R) Arc(tm) Graphics (MTL)
+16:42:45.243: OpenGL loaded successfully, version 4.6 (Core Profile) Mesa 26.3.1-arch1.2, shading language 4.60
+16:42:45.341: ---------------------------------
+16:42:45.341: video settings reset:
+16:42:45.341: 	base resolution:   1920x1080
+16:42:45.341: 	output resolution: 1280x720
+16:42:45.341: 	downscale filter:  Bicubic
+16:42:45.341: 	fps:               30/1
+16:42:45.341: 	format:            NV12
+16:42:45.341: 	YUV mode:          Rec. 709/Partial
+16:42:45.341: NV12 texture support enabled
+16:42:45.341: P010 texture support not available
+16:42:45.345: Audio monitoring device:
+16:42:45.345: 	name: По умолчанию
+16:42:45.345: 	id: default
+16:42:45.347: A DeckLink iterator could not be created.  The DeckLink drivers may not be installed
+16:42:45.347: Failed to initialize module 'decklink.so'
+16:42:45.348: Failed to load 'en-US' text for module: 'decklink-captions.so'
+16:42:45.349: Failed to load 'en-US' text for module: 'decklink-output-ui.so'
+16:42:45.449: [pipewire] Available capture sources:
+16:42:45.449: [pipewire]     - Monitor source
+16:42:45.449: [pipewire]     - Window source
+16:42:45.456: v4l2loopback not installed, virtual camera not registered
+16:42:45.474: [obs-browser]: Version 2.27.5
+16:42:45.474: [obs-browser]: CEF Version 156.0.8078.93 (runtime), 154.0.34+g14c5a08+chromium-154.0.8037.154 (compiled)
+16:42:45.492: LIBVA_DRIVER_NAME variable is set, this could prevent FFmpeg VAAPI from working correctly
+16:42:45.497: VAAPI: API version 1.24
+16:42:45.497: FFmpeg VAAPI H264 encoding supported
+16:42:45.500: FFmpeg VAAPI AV1 encoding supported
+16:42:45.503: FFmpeg VAAPI HEVC encoding supported
+16:42:45.858: [obs-nvenc] NVENC version: 13.1 (compiled) / 13.1 (driver), CUDA driver version: 13.50, AV1 supported: true
+16:42:45.877: [obs-websocket] [obs_module_load] you can haz websockets (Version: 5.7.6 | RPC Version: 1)
+16:42:45.877: [obs-websocket] [obs_module_load] Qt version (compile-time): 6.12.0 | Qt version (run-time): 6.12.0
+16:42:45.877: [obs-websocket] [obs_module_load] Linked ASIO Version: 103802
+16:42:45.877: [obs-websocket] [Config::Load] Existing configuration not found, using defaults.
+16:42:45.877: [obs-websocket] [Config::Load] (FirstLoad) Generating new server password.
+16:42:45.881: [obs-websocket] [obs_module_load] Module loaded.
+16:42:45.883: ---------------------------------
+16:42:45.883: ---------------------------------
+16:42:45.883:   Loaded Modules:
+16:42:45.883:     text-freetype2.so
+16:42:45.883:     rtmp-services.so
+16:42:45.883:     obs-x264.so
+16:42:45.883:     obs-websocket.so
+16:42:45.883:     obs-webrtc.so
+16:42:45.883:     obs-vst.so
+16:42:45.883:     obs-transitions.so
+16:42:45.883:     obs-qsv11.so
+16:42:45.883:     obs-outputs.so
+16:42:45.883:     obs-nvenc.so
+16:42:45.883:     obs-libfdk.so
+16:42:45.883:     obs-filters.so
+16:42:45.883:     obs-ffmpeg.so
+16:42:45.883:     obs-browser.so
+16:42:45.883:     linux-v4l2.so
+16:42:45.883:     linux-pulseaudio.so
+16:42:45.883:     linux-pipewire.so
+16:42:45.883:     linux-jack.so
+16:42:45.883:     linux-capture.so
+16:42:45.883:     linux-alsa.so
+16:42:45.883:     image-source.so
+16:42:45.883:     frontend-tools.so
+16:42:45.883:     decklink-output-ui.so
+16:42:45.883:     decklink-captions.so
+16:42:45.883: ---------------------------------
+16:42:45.883: ---------------------------------
+16:42:45.883: Available Encoders:
+16:42:45.883:   Video Encoders:
+16:42:45.883: 	- ffmpeg_svt_av1 (SVT-AV1)
+16:42:45.883: 	- ffmpeg_aom_av1 (AOM AV1)
+16:42:45.883: 	- ffmpeg_vaapi_tex (FFmpeg VAAPI H.264)
+16:42:45.883: 	- av1_ffmpeg_vaapi_tex (FFmpeg VAAPI AV1)
+16:42:45.883: 	- hevc_ffmpeg_vaapi_tex (FFmpeg VAAPI HEVC)
+16:42:45.883: 	- obs_nvenc_h264_tex (NVIDIA NVENC H.264)
+16:42:45.883: 	- obs_nvenc_hevc_tex (NVIDIA NVENC HEVC)
+16:42:45.883: 	- obs_nvenc_av1_tex (NVIDIA NVENC AV1)
+16:42:45.883: 	- obs_qsv11_v2 (QuickSync H.264)
+16:42:45.883: 	- obs_qsv11_av1 (QuickSync AV1)
+16:42:45.883: 	- obs_qsv11_hevc (QuickSync HEVC)
+16:42:45.883: 	- obs_x264 (x264)
+16:42:45.883:   Audio Encoders:
+16:42:45.883: 	- ffmpeg_aac (FFmpeg AAC)
+16:42:45.883: 	- ffmpeg_opus (FFmpeg Opus)
+16:42:45.883: 	- ffmpeg_pcm_s16le (FFmpeg PCM (16 бит))
+16:42:45.883: 	- ffmpeg_pcm_s24le (FFmpeg PCM (24 бита))
+16:42:45.883: 	- ffmpeg_pcm_f32le (FFmpeg PCM (32 бита с пл. тчк.))
+16:42:45.883: 	- ffmpeg_alac (FFmpeg ALAC (24 бита))
+16:42:45.883: 	- ffmpeg_flac (FFmpeg FLAC (16 бит))
+16:42:45.883: 	- libfdk_aac (libfdk AAC)
+16:42:45.883: ==== Startup complete ===============================================
+16:42:45.886: No scene file found, creating default scene
+16:42:45.919: Failed to register with host portal QDBusError("org.freedesktop.portal.Error.Failed", "Could not register app ID: Connection already associated with an application ID")
+16:42:45.919: All scene data cleared
+16:42:45.919: ------------------------------------------------
+16:42:45.930: Device for 'Audio Output Capture' source Звук раб. стола is also used for audio monitoring.
+16:42:45.930: Deduplication logic is being applied to all monitored sources.
+16:42:45.930: pulse-input: Server name: 'PulseAudio (on PipeWire 1.6.11) 15.0.0'
+16:42:45.931: pulse-input: Audio format: s32le, 48000 Hz, 2 channels
+16:42:45.931: pulse-input: Started recording from 'alsa_output.pci-0000_00_1f.3.analog-stereo.monitor' (default)
+16:42:45.931: pulse-input: Server name: 'PulseAudio (on PipeWire 1.6.11) 15.0.0'
+16:42:45.931: pulse-input: Audio format: s24le, 48000 Hz, 1 channels
+16:42:45.931: pulse-input: Sample format s24le not supported by OBS,using float32le instead for recording
+16:42:45.931: pulse-input: Started recording from 'alsa_input.usb-ME6S_MS_N-B_R-UN__3db_ME6S-00.mono-fallback' (default)
+16:42:45.932: Switched to scene 'Сцена'
+16:42:45.932: Created scene collection 'Безымянный' (clean, Безымянный.json)
+16:42:45.932: ------------------------------------------------
+16:42:45.948: Device for 'Audio Output Capture' source Звук раб. стола is also used for audio monitoring.
+16:42:45.948: Deduplication logic is being applied to all monitored sources.
+16:42:46.494: adding 21 milliseconds of audio buffering, total audio buffering is now 21 milliseconds (source: Микр/доп)
+16:42:46.494: 
+16:42:51.080: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560dddc83250 but 0x0 is focused
+16:42:51.080: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560dddc83250 but 0x0 is focused
+16:42:51.628: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560dddc83250 but 0x0 is focused
+16:42:51.628: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560dddc83250 but 0x0 is focused
+16:42:54.575: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560dddc83250 but 0x0 is focused
+16:42:55.840: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560dddc83250 but 0x0 is focused
+16:42:55.922: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560dddc83250 but 0x0 is focused
+16:43:00.895: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560dddc83250 but 0x0 is focused
+16:43:02.955: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560dddc83250 but 0x0 is focused
+16:43:07.591: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560dddc83250 but 0x0 is focused
+16:43:19.745: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560dddc83250 but 0x0 is focused
+16:43:24.188: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560dddc83250 but 0x0 is focused
+16:43:25.203: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560dddc83250 but 0x0 is focused
+16:43:25.266: 
+16:43:25.266: ==== Auto-config wizard testing commencing ======
+
+16:43:25.266: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560dddc83250 but 0x0 is focused
+16:43:32.295: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560dddc83250 but 0x0 is focused
+16:43:32.379: ---------------------------------
+16:43:32.379: video settings reset:
+16:43:32.379: 	base resolution:   3840x2400
+16:43:32.379: 	output resolution: 1724x1080
+16:43:32.379: 	downscale filter:  Bicubic
+16:43:32.379: 	fps:               60/1
+16:43:32.379: 	format:            NV12
+16:43:32.379: 	YUV mode:          Rec. 709/Partial
+16:43:32.379: NV12 texture support enabled
+16:43:32.379: P010 texture support not available
+16:43:32.393: 
+16:43:32.393: ==== Auto-config wizard testing stopping ========
+
+16:43:38.273: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd075ad0 but 0x0 is focused
+16:43:40.572: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+16:43:40.572: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+16:43:44.361: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+16:43:44.828: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddeea1be0 but 0x0 is focused
+16:43:44.828: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddeea1be0 but 0x0 is focused
+16:43:53.453: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddeea1be0 but 0x0 is focused
+16:43:54.728: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddeea1be0 but 0x0 is focused
+16:43:56.345: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddeea1be0 but 0x0 is focused
+16:43:57.230: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddeea1be0 but 0x0 is focused
+16:43:59.099: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddeea1be0 but 0x0 is focused
+16:44:01.024: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddeea1be0 but 0x0 is focused
+16:44:02.251: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddeea1be0 but 0x0 is focused
+16:44:02.691: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddeea1be0 but 0x0 is focused
+16:44:14.752: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddeea1be0 but 0x0 is focused
+16:44:15.303: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddeea1be0 but 0x0 is focused
+16:54:27.653: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddeea1be0 but 0x0 is focused
+16:54:27.653: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddeea1be0 but 0x0 is focused
+16:54:38.997: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddf3c8dd0 but 0x0 is focused
+16:54:39.120: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddeea1be0 but 0x0 is focused
+16:54:39.121: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddeea1be0 but 0x0 is focused
+16:54:43.041: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddeea1be0 but 0x0 is focused
+16:54:46.699: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddeea1be0 but 0x0 is focused
+16:54:48.427: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddeea1be0 but 0x0 is focused
+16:54:49.436: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddeea1be0 but 0x0 is focused
+16:54:49.729: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddeea1be0 but 0x0 is focused
+16:54:50.080: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddeea1be0 but 0x0 is focused
+16:54:50.378: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddeea1be0 but 0x0 is focused
+16:54:50.839: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddeea1be0 but 0x0 is focused
+16:54:51.812: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddeea1be0 but 0x0 is focused
+16:55:00.645: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddeea1be0 but 0x0 is focused
+16:56:28.067: Last log entry repeated for 20 more lines
+16:56:28.067: ---------------------------------
+16:56:28.067: video settings reset:
+16:56:28.067: 	base resolution:   3840x2400
+16:56:28.067: 	output resolution: 2560x1600
+16:56:28.067: 	downscale filter:  Bicubic
+16:56:28.067: 	fps:               60/1
+16:56:28.067: 	format:            NV12
+16:56:28.067: 	YUV mode:          Rec. 709/Partial
+16:56:28.067: NV12 texture support enabled
+16:56:28.067: P010 texture support not available
+16:56:28.086: Settings changed (outputs, video, appearance)
+16:56:28.086: ------------------------------------------------
+16:56:29.113: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddeea1be0 but 0x0 is focused
+16:56:29.732: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddeea1be0 but 0x0 is focused
+16:56:29.826: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddeea1be0 but 0x0 is focused
+16:56:29.949: Settings changed (appearance)
+16:56:29.950: ------------------------------------------------
+16:56:33.204: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddeea1be0 but 0x0 is focused
+16:56:33.905: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddeea1be0 but 0x0 is focused
+16:56:34.026: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddeea1be0 but 0x0 is focused
+16:56:34.136: Settings changed (appearance)
+16:56:34.136: ------------------------------------------------
+16:56:35.260: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddeea1be0 but 0x0 is focused
+16:56:36.053: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddeea1be0 but 0x0 is focused
+16:56:36.166: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddeea1be0 but 0x0 is focused
+16:56:36.278: Settings changed (appearance)
+16:56:36.278: ------------------------------------------------
+16:56:37.151: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddeea1be0 but 0x0 is focused
+16:56:38.059: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddeea1be0 but 0x0 is focused
+16:56:38.170: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddeea1be0 but 0x0 is focused
+16:56:38.291: Settings changed (appearance)
+16:56:38.291: ------------------------------------------------
+16:56:41.190: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddeea1be0 but 0x0 is focused
+16:56:41.267: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+16:56:41.267: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+16:56:42.752: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+16:56:43.931: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+16:56:44.925: This plugin supports grabbing the mouse only for popup windows
+16:56:44.926: This plugin supports grabbing the mouse only for popup windows
+16:57:03.925: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560dde8b5780 but 0x0 is focused
+16:57:03.925: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560dde8b5780 but 0x0 is focused
+16:57:04.085: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+16:57:04.085: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+16:57:04.255: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560dde8b5780 but 0x0 is focused
+16:57:04.255: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560dde8b5780 but 0x0 is focused
+16:57:10.094: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560dde8b5780 but 0x0 is focused
+16:57:10.214: PipeWire initialized
+16:57:10.221: User added source 'Захват экрана (PipeWire)' (pipewire-screen-capture-source) to scene 'Сцена'
+16:57:10.245: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+16:57:10.245: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+16:57:10.254: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddec83730 but 0x0 is focused
+16:57:10.254: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddec83730 but 0x0 is focused
+16:57:10.256: [pipewire] Screencast session created
+16:57:10.745: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560dd9297780 but 0x0 is focused
+16:57:18.923: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddec83730 but 0x0 is focused
+16:57:18.923: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddec83730 but 0x0 is focused
+16:57:19.104: [pipewire] Asking for monitor and window
+16:57:19.114: [pipewire] source selected, setting up screencast
+16:57:19.127: [pipewire] Server version: 1.6.11
+16:57:19.127: [pipewire] Library version: 1.6.11
+16:57:19.127: [pipewire] Header version: 1.6.10
+16:57:19.127: [pipewire] Created stream 0x560ddec6c130
+16:57:19.127: [pipewire] Stream 0x560ddec6c130 state: "connecting" (error: none)
+16:57:19.127: [pipewire] Playing stream 0x560ddec6c130
+16:57:19.127: [pipewire] Stream 0x560ddec6c130 state: "paused" (error: none)
+16:57:19.130: [pipewire] Negotiated format:
+16:57:19.130: [pipewire]     Format: 12 (Spa:Enum:VideoFormat:BGRA)
+16:57:19.130: [pipewire]     Modifier: 0x0
+16:57:19.130: [pipewire]     Size: 2560x1600
+16:57:19.130: [pipewire]     Framerate: 0/1
+16:57:19.133: [pipewire] Negotiated format:
+16:57:19.133: [pipewire]     Format: 12 (Spa:Enum:VideoFormat:BGRA)
+16:57:19.133: [pipewire]     Modifier: 0x10000000000000f
+16:57:19.133: [pipewire]     Size: 2560x1600
+16:57:19.133: [pipewire]     Framerate: 0/1
+16:57:19.154: [pipewire] Stream 0x560ddec6c130 state: "streaming" (error: none)
+16:57:22.626: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddec83730 but 0x0 is focused
+16:57:22.713: [pipewire] Stream 0x560ddec6c130 state: "paused" (error: none)
+16:57:22.713: [pipewire] Stream 0x560ddec6c130 state: "unconnected" (error: none)
+16:57:22.717: PipeWire initialized
+16:57:22.724: [pipewire] Screencast session created
+16:57:24.186: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddec83730 but 0x0 is focused
+16:57:24.186: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddec83730 but 0x0 is focused
+16:57:24.249: [pipewire] Failed to select source, denied or cancelled by user
+16:57:24.950: PipeWire initialized
+16:57:24.951: [pipewire] Screencast session created
+16:57:29.203: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddec83730 but 0x0 is focused
+16:57:29.203: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddec83730 but 0x0 is focused
+16:57:29.372: [pipewire] Asking for monitor and window
+16:57:29.374: [pipewire] source selected, setting up screencast
+16:57:29.378: [pipewire] Server version: 1.6.11
+16:57:29.378: [pipewire] Library version: 1.6.11
+16:57:29.378: [pipewire] Header version: 1.6.10
+16:57:29.378: [pipewire] Created stream 0x560ddec6c130
+16:57:29.378: [pipewire] Stream 0x560ddec6c130 state: "connecting" (error: none)
+16:57:29.378: [pipewire] Playing stream 0x560ddec6c130
+16:57:29.378: [pipewire] Stream 0x560ddec6c130 state: "paused" (error: none)
+16:57:29.385: [pipewire] Negotiated format:
+16:57:29.385: [pipewire]     Format: 12 (Spa:Enum:VideoFormat:BGRA)
+16:57:29.385: [pipewire]     Modifier: 0x0
+16:57:29.385: [pipewire]     Size: 2560x1600
+16:57:29.385: [pipewire]     Framerate: 0/1
+16:57:29.387: [pipewire] Negotiated format:
+16:57:29.387: [pipewire]     Format: 12 (Spa:Enum:VideoFormat:BGRA)
+16:57:29.387: [pipewire]     Modifier: 0x10000000000000f
+16:57:29.387: [pipewire]     Size: 2560x1600
+16:57:29.387: [pipewire]     Framerate: 0/1
+16:57:29.396: [pipewire] Stream 0x560ddec6c130 state: "streaming" (error: none)
+16:57:29.746: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddec83730 but 0x0 is focused
+16:57:29.832: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+16:57:29.832: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+16:57:31.141: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+16:57:42.890: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+16:57:42.971: Attempted to add Scene without specifying a canvas! Using default canvas instead.
+16:57:42.978: Switched to Preview/Program mode
+16:57:42.978: ------------------------------------------------
+16:57:44.949: Switched to scene 'Сцена'
+16:57:44.950: Switched to regular Preview mode
+16:57:44.950: ------------------------------------------------
+16:57:46.664: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+16:57:46.994: [obs-nvenc: 'simple_video_recording'] Not running on NVIDIA GPU, falling back to non-texture encoder
+16:57:47.121: [obs-nvenc: 'simple_video_recording'] settings:
+16:57:47.121: 	codec:        H264
+16:57:47.121: 	rate_control: CQP
+16:57:47.121: 	cqp:          23
+16:57:47.121: 	keyint:       250
+16:57:47.121: 	preset:       p5
+16:57:47.121: 	tuning:       hq
+16:57:47.121: 	multipass:    qres
+16:57:47.121: 	profile:      high
+16:57:47.121: 	width:        2560
+16:57:47.121: 	height:       1600
+16:57:47.121: 	b-frames:     2
+16:57:47.121: 	b-ref-mode:   0
+16:57:47.121: 	lookahead:    true (8 frames)
+16:57:47.121: 	aq:           true
+16:57:47.121: 
+16:57:47.204: libfdk_aac encoder created
+16:57:47.204: libfdk_aac bitrate: 192, channels: 2
+16:57:47.204: libfdk_aac encoder created
+16:57:47.204: libfdk_aac bitrate: 192, channels: 2
+16:57:47.204: libfdk_aac encoder created
+16:57:47.204: libfdk_aac bitrate: 192, channels: 2
+16:57:47.204: libfdk_aac encoder created
+16:57:47.204: libfdk_aac bitrate: 192, channels: 2
+16:57:47.204: libfdk_aac encoder created
+16:57:47.204: libfdk_aac bitrate: 192, channels: 2
+16:57:47.205: libfdk_aac encoder created
+16:57:47.205: libfdk_aac bitrate: 192, channels: 2
+16:57:47.206: ==== Recording Start ===============================================
+16:57:47.206: [mp4 output: 'simple_file_output'] Writing Hybrid MP4/MOV file '/home/zxcSVO/DATA/records/2026-11-21_16-57-46.mp4'...
+16:58:05.915: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+16:58:05.915: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+16:58:07.775: [mp4 muxer: 'simple_file_output'] Flushing final fragment...
+16:58:07.776: [mp4 muxer: 'simple_file_output'] Number of fragments: 5
+16:58:07.777: [mp4 muxer: 'simple_file_output'] Full moov size: 39 KiB
+16:58:07.777: [mp4 muxer: 'simple_file_output'] Final mdat size: 45547 KiB
+16:58:07.777: Output 'simple_file_output': stopping
+16:58:07.777: Output 'simple_file_output': Total frames output: 1218
+16:58:07.777: Output 'simple_file_output': Total drawn frames: 1234
+16:58:07.777: [mp4 output: 'simple_file_output'] Waiting for file writer to finish...
+16:58:07.777: ==== Recording Stop ================================================
+16:58:07.778: [mp4 output: 'simple_file_output'] File output complete. Finalization took 2 ms.
+16:58:07.980: libfdk_aac encoder destroyed
+16:58:07.980: libfdk_aac encoder destroyed
+16:58:07.980: libfdk_aac encoder destroyed
+16:58:07.980: libfdk_aac encoder destroyed
+16:58:07.980: libfdk_aac encoder destroyed
+16:58:07.980: libfdk_aac encoder destroyed
+16:58:15.098: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+16:58:15.098: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+16:58:15.662: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+16:58:15.662: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+16:58:16.497: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+16:58:16.497: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+16:59:13.752: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+16:59:13.752: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+16:59:14.723: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+16:59:14.723: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+16:59:15.337: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+16:59:15.337: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+16:59:15.583: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+16:59:15.583: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+16:59:17.736: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+16:59:19.565: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+16:59:22.566: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddf5466e0 but 0x0 is focused
+16:59:22.566: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddf5466e0 but 0x0 is focused
+16:59:22.865: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+16:59:22.865: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+16:59:23.102: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddf5466e0 but 0x0 is focused
+16:59:23.102: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddf5466e0 but 0x0 is focused
+16:59:27.412: adding 21 milliseconds of audio buffering, total audio buffering is now 42 milliseconds (source: Микр/доп)
+16:59:27.412: 
+16:59:34.916: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd075ad0 but 0x560ddf5466e0 is focused
+16:59:34.932: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x560ddf5466e0 is focused
+16:59:35.635: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x560ddf5466e0 is focused
+16:59:35.702: pulse-am: Prevented feedback-loop in 'default'
+16:59:37.584: virtual void QtWaylandClient::QWaylandTextInputv3::enableSurface(wl_surface*) Trying to enable 0x560ddf5466e0 but 0x560ddf5466e0 has focus
+16:59:40.410: virtual void QtWaylandClient::QWaylandTextInputv3::enableSurface(wl_surface*) Trying to enable 0x560ddf5466e0 but 0x560ddf5466e0 has focus
+16:59:44.785: virtual void QtWaylandClient::QWaylandTextInputv3::enableSurface(wl_surface*) Trying to enable 0x560ddf5466e0 but 0x560ddf5466e0 has focus
+16:59:44.915: virtual void QtWaylandClient::QWaylandTextInputv3::enableSurface(wl_surface*) Trying to enable 0x560ddf5466e0 but 0x560ddf5466e0 has focus
+16:59:45.956: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd075ad0 but 0x560ddf5466e0 is focused
+16:59:45.988: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x560ddf5466e0 is focused
+16:59:48.146: virtual void QtWaylandClient::QWaylandTextInputv3::enableSurface(wl_surface*) Trying to enable 0x560ddf5466e0 but 0x560ddf5466e0 has focus
+17:00:00.590: User changed audio monitoring for source 'Звук раб. стола' to: false
+17:00:01.527: pulse-am: Prevented feedback-loop in 'default'
+17:00:01.527: User changed audio monitoring for source 'Звук раб. стола' to: true
+17:00:02.035: User changed audio monitoring for source 'Звук раб. стола' to: false
+17:00:02.541: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd075ad0 but 0x0 is focused
+17:00:02.660: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddf5466e0 but 0x0 is focused
+17:00:02.660: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddf5466e0 but 0x0 is focused
+17:00:03.176: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddf5466e0 but 0x0 is focused
+17:00:03.262: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+17:00:03.262: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+17:00:05.311: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+17:01:02.591: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+17:01:02.591: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+17:01:39.228: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+17:01:39.228: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+17:01:40.263: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+17:01:40.263: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+17:02:19.126: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+17:02:19.126: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+17:09:01.697: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+17:09:01.697: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+17:10:10.977: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+17:10:10.977: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+17:11:34.876: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+17:11:34.876: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+17:11:35.210: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+17:11:35.211: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+17:14:05.518: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+17:14:05.518: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+17:14:07.192: ==== Shutting down ==================================================
+17:14:07.195: pulse-input: Stopped recording from 'alsa_output.pci-0000_00_1f.3.analog-stereo.monitor'
+17:14:07.195: pulse-input: Got 75247 packets with 90296400 frames
+17:14:07.195: Deduplication logic stopped.
+17:14:07.195: pulse-input: Stopped recording from 'alsa_input.usb-ME6S_MS_N-B_R-UN__3db_ME6S-00.mono-fallback'
+17:14:07.195: pulse-input: Got 75261 packets with 90313200 frames
+17:14:07.196: [pipewire] Stream 0x560ddec6c130 state: "paused" (error: none)
+17:14:07.196: [pipewire] Stream 0x560ddec6c130 state: "unconnected" (error: none)
+17:14:07.222: All scene data cleared
+17:14:07.222: ------------------------------------------------
+17:14:07.223: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x560ddd076df0 but 0x0 is focused
+17:14:07.223: Crash sentinel location '/home/zxcSVO/.config/obs-studio/.sentinel' does not exist
+17:14:07.225: Tried to call obs_frontend_remove_event_callback with no callbacks!
+17:14:07.265: [obs-websocket] [obs_module_unload] Shutting down...
+17:14:07.343: Tried to call obs_frontend_remove_event_callback with no callbacks!
+17:14:07.343: [obs-websocket] [obs_module_unload] Finished shutting down.
+17:14:07.344: Tried to call obs_frontend_is_safe_mode_enabled with no callbacks!
+17:14:07.355: [Scripting] Total detached callbacks: 0
+17:14:07.355: Freeing OBS context data
+17:14:07.364: Crash sentinel location '/home/zxcSVO/.config/obs-studio/.sentinel' does not exist
+17:14:07.369: == Profiler Results =============================
+17:14:07.369: run_program_init: 816.167 ms
+17:14:07.369:  ┣OBSApp::AppInit: 15.694 ms
+17:14:07.369:  ┃ ┗OBSApp::InitLocale: 1.192 ms
+17:14:07.369:  ┗OBSApp::OBSInit: 784.986 ms
+17:14:07.369:    ┣obs_startup: 1.225 ms
+17:14:07.369:    ┗OBSBasic::OBSInit: 759.27 ms
+17:14:07.369:      ┣OBSBasic::InitBasicConfig: 0.404 ms
+17:14:07.369:      ┣OBSBasic::ResetAudio: 0.247 ms
+17:14:07.369:      ┣OBSBasic::ResetVideo: 152.142 ms
+17:14:07.369:      ┃ ┗obs_init_graphics: 147.602 ms
+17:14:07.369:      ┃   ┗shader compilation: 95.035 ms
+17:14:07.369:      ┣OBSBasic::InitOBSCallbacks: 0.002 ms
+17:14:07.369:      ┣OBSBasic::InitHotkeys: 0.019 ms
+17:14:07.369:      ┣obs_init_module(decklink.so): 0.038 ms
+17:14:07.369:      ┣obs_init_module(decklink-captions.so): 0 ms
+17:14:07.369:      ┣obs_init_module(decklink-output-ui.so): 0 ms
+17:14:07.369:      ┣obs_init_module(frontend-tools.so): 77.29 ms
+17:14:07.369:      ┣obs_init_module(image-source.so): 0.004 ms
+17:14:07.369:      ┣obs_init_module(linux-alsa.so): 0.001 ms
+17:14:07.369:      ┣obs_init_module(linux-capture.so): 0 ms
+17:14:07.369:      ┣obs_init_module(linux-jack.so): 0.001 ms
+17:14:07.369:      ┣obs_init_module(linux-pipewire.so): 12.68 ms
+17:14:07.369:      ┣obs_init_module(linux-pulseaudio.so): 0.002 ms
+17:14:07.369:      ┣obs_init_module(linux-v4l2.so): 3.378 ms
+17:14:07.369:      ┣obs_init_module(obs-browser.so): 0.086 ms
+17:14:07.369:      ┣obs_init_module(obs-ffmpeg.so): 10.871 ms
+17:14:07.369:      ┣obs_init_module(obs-filters.so): 0.009 ms
+17:14:07.369:      ┣obs_init_module(obs-libfdk.so): 0.001 ms
+17:14:07.369:      ┣obs_init_module(obs-nvenc.so): 352.756 ms
+17:14:07.369:      ┃ ┗nvenc_check: 352.751 ms
+17:14:07.369:      ┣obs_init_module(obs-outputs.so): 0.003 ms
+17:14:07.369:      ┣obs_init_module(obs-qsv11.so): 9.896 ms
+17:14:07.369:      ┣obs_init_module(obs-transitions.so): 0.004 ms
+17:14:07.369:      ┣obs_init_module(obs-vst.so): 0.001 ms
+17:14:07.369:      ┣obs_init_module(obs-webrtc.so): 0.003 ms
+17:14:07.369:      ┣obs_init_module(obs-websocket.so): 4.022 ms
+17:14:07.369:      ┣obs_init_module(obs-x264.so): 0.002 ms
+17:14:07.369:      ┣obs_init_module(rtmp-services.so): 0.126 ms
+17:14:07.369:      ┣obs_init_module(text-freetype2.so): 0.017 ms
+17:14:07.369:      ┣OBSBasic::InitService: 0.723 ms
+17:14:07.369:      ┣OBSBasic::ResetOutputs: 0.074 ms
+17:14:07.369:      ┣OBSBasic::CreateHotkeys: 0.025 ms
+17:14:07.369:      ┣OBSBasic::InitPrimitives: 0.085 ms
+17:14:07.369:      ┗OBSBasic::Load: 46.992 ms
+17:14:07.369: obs_hotkey_thread(25 ms): min=0 ms, median=0 ms, max=0.015 ms, 99th percentile=0.001 ms, 100% below 25 ms
+17:14:07.369: audio_thread(Audio): min=0.01 ms, median=0.046 ms, max=12.706 ms, 99th percentile=0.768 ms
+17:14:07.369:  ┗receive_audio: min=0.001 ms, median=0.148 ms, max=5.512 ms, 99th percentile=0.326 ms, 0.066242 calls per parent call
+17:14:07.369:    ┣buffer_audio: min=0 ms, median=0.001 ms, max=0.013 ms, 99th percentile=0.002 ms
+17:14:07.369:    ┗do_encode: min=0.052 ms, median=0.146 ms, max=5.51 ms, 99th percentile=0.323 ms
+17:14:07.369:      ┣encode(simple_aac_recording0): min=0.114 ms, median=0.181 ms, max=2.07 ms, 99th percentile=0.339 ms, 0.166667 calls per parent call
+17:14:07.369:      ┣send_packet: min=0 ms, median=0.001 ms, max=5.361 ms, 99th percentile=0.066 ms
+17:14:07.369:      ┣encode(simple_aac_recording1): min=0.059 ms, median=0.147 ms, max=0.626 ms, 99th percentile=0.305 ms, 0.166667 calls per parent call
+17:14:07.369:      ┣encode(simple_aac_recording2): min=0.05 ms, median=0.138 ms, max=0.423 ms, 99th percentile=0.277 ms, 0.166667 calls per parent call
+17:14:07.369:      ┣encode(simple_aac_recording3): min=0.052 ms, median=0.134 ms, max=0.76 ms, 99th percentile=0.27 ms, 0.166667 calls per parent call
+17:14:07.369:      ┣encode(simple_aac_recording4): min=0.053 ms, median=0.13 ms, max=0.608 ms, 99th percentile=0.266 ms, 0.166667 calls per parent call
+17:14:07.369:      ┗encode(simple_aac_recording5): min=0.055 ms, median=0.13 ms, max=1.582 ms, 99th percentile=0.269 ms, 0.166667 calls per parent call
+17:14:07.369: obs_graphics_thread(33.3333 ms): min=0.084 ms, median=0.731 ms, max=13.207 ms, 99th percentile=0.915 ms, 100% below 33.333 ms
+17:14:07.369:  ┣tick_sources: min=0 ms, median=0.008 ms, max=2.482 ms, 99th percentile=0.011 ms
+17:14:07.369:  ┣output_frame: min=0.047 ms, median=0.567 ms, max=1.004 ms, 99th percentile=0.655 ms
+17:14:07.369:  ┃ ┗gs_context(video->graphics): min=0.047 ms, median=0.567 ms, max=1.004 ms, 99th percentile=0.654 ms
+17:14:07.369:  ┃   ┣render_video: min=0.012 ms, median=0.029 ms, max=0.049 ms, 99th percentile=0.041 ms
+17:14:07.369:  ┃   ┃ ┗render_main_texture: min=0.011 ms, median=0.025 ms, max=0.042 ms, 99th percentile=0.036 ms
+17:14:07.369:  ┃   ┗gs_flush: min=0.023 ms, median=0.535 ms, max=0.975 ms, 99th percentile=0.615 ms
+17:14:07.369:  ┗render_displays: min=0.001 ms, median=0.135 ms, max=12.727 ms, 99th percentile=0.238 ms
+17:14:07.369: obs_graphics_thread(16.6667 ms): min=0.056 ms, median=0.697 ms, max=34.707 ms, 99th percentile=0.959 ms, 99.9914% below 16.667 ms
+17:14:07.369:  ┣tick_sources: min=0.001 ms, median=0.008 ms, max=0.378 ms, 99th percentile=0.019 ms
+17:14:07.369:  ┣output_frame: min=0.013 ms, median=0.542 ms, max=14.065 ms, 99th percentile=0.672 ms
+17:14:07.369:  ┃ ┗gs_context(video->graphics): min=0.013 ms, median=0.541 ms, max=14.06 ms, 99th percentile=0.672 ms
+17:14:07.369:  ┃   ┣render_video: min=0.003 ms, median=0.026 ms, max=0.229 ms, 99th percentile=0.045 ms
+17:14:07.369:  ┃   ┃ ┗render_main_texture: min=0.003 ms, median=0.023 ms, max=0.225 ms, 99th percentile=0.04 ms
+17:14:07.369:  ┃   ┗gs_flush: min=0.008 ms, median=0.513 ms, max=13.998 ms, 99th percentile=0.625 ms
+17:14:07.369:  ┗render_displays: min=0.034 ms, median=0.13 ms, max=33.584 ms, 99th percentile=0.261 ms
+17:14:07.369: OBSBasic::ResetVideo: min=24.476 ms, median=0 ms, max=217.623 ms, 99th percentile=217.623 ms
+17:14:07.369: OBSBasic::ResetOutputs: min=0.074 ms, median=0 ms, max=7.731 ms, 99th percentile=7.731 ms
+17:14:07.369: OBSBasicSettings::LoadThemeList: min=0.003 ms, median=0.003 ms, max=0.025 ms, 99th percentile=0.025 ms
+17:14:07.369: obs_graphics_thread(16.6667 ms): min=0.069 ms, median=0.374 ms, max=60.846 ms, 99th percentile=1.43 ms, 99.9953% below 16.667 ms
+17:14:07.370:  ┣tick_sources: min=0.001 ms, median=0.008 ms, max=20.415 ms, 99th percentile=0.016 ms
+17:14:07.370:  ┣output_frame: min=0.017 ms, median=0.218 ms, max=21.771 ms, 99th percentile=1.194 ms
+17:14:07.370:  ┃ ┣gs_context(video->graphics): min=0.017 ms, median=0.217 ms, max=21.77 ms, 99th percentile=0.786 ms
+17:14:07.370:  ┃ ┃ ┣render_video: min=0.005 ms, median=0.039 ms, max=19.95 ms, 99th percentile=0.108 ms
+17:14:07.370:  ┃ ┃ ┃ ┣render_main_texture: min=0.004 ms, median=0.037 ms, max=0.323 ms, 99th percentile=0.086 ms
+17:14:07.370:  ┃ ┃ ┃ ┣render_output_texture: min=0.007 ms, median=0.012 ms, max=11.599 ms, 99th percentile=0.027 ms, 0.0194184 calls per parent call
+17:14:07.370:  ┃ ┃ ┃ ┣render_convert_texture: min=0.01 ms, median=0.019 ms, max=5.897 ms, 99th percentile=0.037 ms, 0.0194184 calls per parent call
+17:14:07.370:  ┃ ┃ ┃ ┗stage_output_texture: min=0.008 ms, median=0.016 ms, max=2.404 ms, 99th percentile=0.03 ms, 0.0194184 calls per parent call
+17:14:07.370:  ┃ ┃ ┣gs_flush: min=0.01 ms, median=0.163 ms, max=1.805 ms, 99th percentile=0.706 ms
+17:14:07.370:  ┃ ┃ ┗download_frame: min=0 ms, median=0.05 ms, max=1.45 ms, 99th percentile=0.113 ms, 0.0194184 calls per parent call
+17:14:07.370:  ┃ ┗output_video_data: min=0.62 ms, median=0.793 ms, max=2.41 ms, 99th percentile=1.31 ms, 0.0194027 calls per parent call
+17:14:07.370:  ┗render_displays: min=0.001 ms, median=0.112 ms, max=13.866 ms, 99th percentile=0.247 ms
+17:14:07.370: video_thread(video): min=0.94 ms, median=1.405 ms, max=19.913 ms, 99th percentile=4.278 ms
+17:14:07.370:  ┗receive_video: min=0.939 ms, median=1.404 ms, max=19.912 ms, 99th percentile=4.277 ms
+17:14:07.370:    ┗do_encode: min=0.939 ms, median=1.403 ms, max=19.911 ms, 99th percentile=4.276 ms
+17:14:07.370:      ┣encode(simple_video_recording): min=0.937 ms, median=1.393 ms, max=19.908 ms, 99th percentile=4.27 ms
+17:14:07.370:      ┗send_packet: min=0.001 ms, median=0.006 ms, max=0.261 ms, 99th percentile=0.037 ms
+17:14:07.370: =================================================
+17:14:07.370: == Profiler Time Between Calls ==================
+17:14:07.370: obs_hotkey_thread(25 ms): min=25.007 ms, median=25.061 ms, max=28.756 ms, 99.7776% within ±2% of 25 ms (0% lower, 0.222429% higher)
+17:14:07.370: obs_graphics_thread(33.3333 ms): min=32.571 ms, median=33.333 ms, max=34.099 ms, 99.8582% within ±2% of 33.333 ms (0.070922% lower, 0.070922% higher)
+17:14:07.370: obs_graphics_thread(16.6667 ms): min=6.465 ms, median=16.667 ms, max=34.715 ms, 99.8882% within ±2% of 16.667 ms (0.0537322% lower, 0.0580308% higher)
+17:14:07.370: obs_graphics_thread(16.6667 ms): min=5.817 ms, median=16.667 ms, max=60.85 ms, 99.6868% within ±2% of 16.667 ms (0.157364% lower, 0.15579% higher)
+17:14:07.370: =================================================
+17:14:07.382: Number of memory leaks: 0
