@@ -1,0 +1,32 @@
+#!/bin/bash
+
+export XDG_RUNTIME_DIR="/run/user/$(id -u)"
+
+if [ -d "$XDG_RUNTIME_DIR/hypr" ]; then
+  for d in "$XDG_RUNTIME_DIR"/hypr/*/; do
+    if [ -S "${d}.socket.sock" ]; then
+      export HYPRLAND_INSTANCE_SIGNATURE=$(basename "$d")
+      break
+    fi
+  done
+fi
+
+if [ -z "${HYPRLAND_INSTANCE_SIGNATURE:-}" ]; then
+  echo "Не найден сокет Hyprland" >&2
+  exit 2
+fi
+
+MONITOR="eDP-1"
+RESOLUTION="2560x1600"
+POSITION="0x0"
+SCALE="1.33"
+
+AC_PATH="/sys/class/power_supply/ACAD/online"
+
+AC_STATE=$(cat "$AC_PATH")
+
+if [ "$AC_STATE" = "1" ]; then
+  hyprctl eval "hl.monitor({ output = \"${MONITOR}\", mode = \"${RESOLUTION}@240\", position = \"${POSITION}\", scale = ${SCALE} })"
+else
+  hyprctl eval "hl.monitor({ output = \"${MONITOR}\", mode = \"${RESOLUTION}@60\", position = \"${POSITION}\", scale = ${SCALE} })"
+fi

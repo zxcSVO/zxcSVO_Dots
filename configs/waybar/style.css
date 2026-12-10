@@ -1,0 +1,245 @@
+/* Animations */
+@keyframes blink {
+  to {
+    background-color: #ffffff;
+    color: black;
+  }
+}
+
+* {
+  border: none;
+  border-radius: 0;
+  font-family: JetBrainsMonoNL Nerd Font;
+  font-weight: 600;
+  font-size: 12px;
+  min-height: 0;
+}
+
+window#waybar {
+  background-color: #272e33;
+  border-style: solid;
+  border-color: #a7c080;
+  border-width: 1px;
+  color: white;
+}
+
+#window {
+  background-color: #272e33;
+  color: #d3c6aa;
+  padding: 0px 10px 0px 10px;
+  min-height: 27px;
+  min-width: 0px;
+  border-style: solid;
+  border-color: #a7c080;
+  border-width: 1px 0px;
+}
+
+#workspaces {
+  background-color: #272e33;
+  margin: 0px;
+  border-style: solid;
+  border-color: #a7c080;
+  border-width: 1px 0px 1px 1px;
+}
+#workspaces button {
+  /*padding: 0px 5px;*/
+  padding: 0;
+  margin: 0;
+  min-width: 27px;
+  min-height: 27px;
+  color: #d3c6aa;
+}
+
+/*#workspaces button.focused {
+  color: #24283b;
+  background-color: #7aa2f7;
+}*/
+
+#workspaces button:hover {
+  /*background-color: #7dcfff;*/
+  background-color: #83c092;
+  color: #343f44;
+}
+
+#custom-date,
+#clock,
+#battery,
+#pulseaudio,
+#network {
+  background-color: #272e33;
+  border-style: solid;
+  border-color: #a7c080;
+  border-width: 1px 0px 1px 2px;
+  padding: 0px 10px;
+}
+
+#custom-date {
+  color: #7dcfff;
+}
+
+#custom-power {
+  color: #24283b;
+  background-color: #7aa2f7;
+  padding: 0px 10px;
+}
+
+#custom-logo {
+  color: white;
+  font-size: 20px;
+  background-color: transparent;
+  border-radius: 2px;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  margin-left: 3px;
+  padding: 0px 5px;
+}
+
+#custom-keyboardbacklight {
+  color: #b9f27c;
+  margin: 5px 0;
+  padding: 0 7px;
+  background-color: #1d202e;
+  border-radius: 2px 2px 2px 2px;
+  margin-right: 3px;
+}
+
+#clock {
+  color: #d699b9;
+}
+
+#battery {
+  color: #a7c080;
+  padding: 0 10px;
+  background-color: #272e33;
+  border-width: 1px 1px 1px 2px;
+}
+
+#battery.charging {
+  color: #a7c080;
+}
+
+#battery.warning:not(.charging) {
+  background-color: #f7768e;
+  color: #24283b;
+  border-radius: 2px 2px 2px 2px;
+}
+
+#network {
+  color: #e67e80;
+}
+
+#pulseaudio {
+  color: #dbbc7f;
+}
+
+#temperature {
+  background-color: #1d202e;
+  margin: 5px 0;
+  padding: 0 10px;
+  border-top-left-radius: 2px;
+  border-bottom-left-radius: 2px;
+  color: #82e4ff;
+}
+
+#disk {
+  color: #b9f27c;
+  margin: 5px 0;
+  padding: 0 10px;
+  background-color: #1d202e;
+  border-radius: 2px 2px 2px 2px;
+  margin-right: 3px;
+}
+
+#memory {
+  background-color: #272e33;
+  border-style: solid;
+  border-color: #a7c080;
+  border-width: 1px 0px 1px 2px;
+  padding: 0 10px;
+  color: #e67e80;
+}
+
+#mpris {
+  background-color: #1d202e;
+  margin: 5px 0;
+  margin-right: 3px;
+  padding: 0 10px;
+  border-radius: 2px 2px 2px 2px;
+  color: #a6da95;
+}
+
+#cava {
+  background-color: #1d202e;
+  margin: 5px 0;
+  margin-right: 3px;
+  padding: 0 10px;
+  border-radius: 2px 2px 2px 2px;
+  color: #a6da95;
+}
+
+#language {
+  background-color: #272e33;
+  padding: 0 10px;
+  color: #e67e80;
+  border-style: solid;
+  border-color: #a7c080;
+  border-width: 1px 0px;
+}
+
+#cpu {
+  padding: 0 10px;
+  background-color: #272e33;
+  color: #e67e80;
+  border-style: solid;
+  border-color: #a7c080;
+  border-width: 1px 0px 1px 2px;
+}
+
+#backlight {
+  color: #a7c080;
+  padding: 0 10px;
+  background-color: #272e33;
+  border-style: solid;
+  border-color: #a7c080;
+  border-width: 1px 0px 1px 2px;
+}
+
+#tray {
+  background-color: #7aa2f7;
+  margin: 5px;
+  margin-left: 0px;
+  margin-right: 3px;
+  border-radius: 2px;
+  padding: 0 10px;
+}
+
+#tray menu {
+  background-color: #1d202e;
+  color: #7dcfff;
+  border-radius: 2px 2px 2px 2px;
+}
+
+#tray > * {
+  padding: 0 2px;
+  margin: 0 2px;
+}
+
+#systemd-failed-units {
+  margin: 5px 0;
+  padding: 0 10px;
+  background-color: #b9f27c;
+  color: #24283b;
+  border-radius: 2px 2px 2px 2px;
+  margin-right: 3px;
+}
+
+#systemd-failed-units.degraded {
+  background-color: #f7768e;
+  color: #24283b;
+  border-radius: 2px 2px 2px 2px;
+  /* animation-name: blink; */
+  animation-duration: 1s;
+  animation-timing-function: steps(12);
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}

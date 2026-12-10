@@ -1,0 +1,55 @@
+#!/bin/fish
+
+if not command -v brightnessctl >/dev/null
+    echo "Ошибка: brightnessctl не установлен. Установите (sudo apt install brightnessctl)." >&2
+    exit 1
+end
+
+function get_monitor_brightness
+    brightnessctl -d intel_backlight -p | grep -o '[0-9]*%' | head -1
+end
+
+function get_keyboard_brightness
+    brightnessctl -d asus::kbd_backlight get
+end
+
+if test (count $argv) -eq 0
+    echo "Монитор: "(get_monitor_brightness)
+    echo "Клавиатура: "(get_keyboard_brightness)
+    exit 0
+end
+
+if test (count $argv) -lt 2
+    echo "Использование: $argv[0] {mon|keyb} <значение>"
+    echo "  mon   – яркость в процентах (например, 50 или 50%)"
+    echo "  keyb  – яркость от 0 до 3"
+    exit 1
+end
+
+set device $argv[1]
+set value $argv[2]
+
+switch $device
+    case mon
+        if not string match -r '%$' $value >/dev/null
+            set value $value%
+        end
+        brightnessctl -d intel_backlight s $value >/dev/null
+
+    case kbd
+        if not string match -r '^[0-3]$' $value >/dev/null
+            echo "Ошибка: для клавиатуры значение должно быть от 0 до 3." >&2
+            exit 1
+        end
+        brightnessctl -d asus::kbd_backlight s $value >/dev/null
+
+    case '*'
+        echo "Ошибка: неизвестное устройство '$device'. Используйте mon или keyb." >&2
+        exit 1
+end
+
+if test $status -eq 0
+    echo "Яркость изменена."
+else
+    echo "Ошибка при изменении яркости." >&2
+end
