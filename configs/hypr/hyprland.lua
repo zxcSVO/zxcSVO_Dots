@@ -34,7 +34,7 @@ hl.on("hyprland.start", function()
 	hl.exec_cmd("xwaylandvideobridge")
 	hl.exec_cmd("copyq --start-server")
 	hl.exec_cmd("gsr-ui")
-	hl.exec_cmd("/home/zxcSVO/scripts/powerSupplyMonRefreshRate")
+	hl.exec_cmd("/home/zxcSVO/zxcsvoDots/scripts/powerSupplyMonRefreshRate")
 end)
 
 -------------------------------
