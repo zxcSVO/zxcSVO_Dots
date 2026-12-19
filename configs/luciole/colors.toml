@@ -1,0 +1,111 @@
+# Everforest Dark Hard for Luciole
+# Палитра основана на официальных hex-значениях Everforest Dark Hard.
+
+[colors]
+primary = "#a7c080"
+on_primary = "#1e2326"
+primary_container = "#3a515d"
+on_primary_container = "#d3c6aa"
+
+secondary = "#7fbbb3"
+on_secondary = "#1e2326"
+secondary_container = "#414b50"
+on_secondary_container = "#d3c6aa"
+
+tertiary = "#d699b6"
+on_tertiary = "#1e2326"
+tertiary_container = "#503946"
+on_tertiary_container = "#d3c6aa"
+
+error = "#e67e80"
+on_error = "#1e2326"
+error_container = "#4c3743"
+on_error_container = "#ffdad6"
+
+surface = "#1e2326"
+surface_container_low = "#272e33"
+surface_container = "#2e383c"
+surface_container_high = "#414b50"
+surface_container_highest = "#4f585e"
+
+on_surface = "#d3c6aa"
+on_surface_variant = "#859289"
+
+outline_variant = "#859289"
+hover = "#4f6357"                  # светло-зелёный для наведения (меню, путь)
+on_hover = "#d3c6aa"
+shadow = "#000000"
+scrim = "#000000"
+
+[dark]
+primary = "#a7c080"
+on_primary = "#1e2326"
+primary_container = "#3a515d"
+on_primary_container = "#d3c6aa"
+
+secondary = "#7fbbb3"
+on_secondary = "#1e2326"
+secondary_container = "#414b50"
+on_secondary_container = "#d3c6aa"
+
+tertiary = "#d699b6"
+on_tertiary = "#1e2326"
+tertiary_container = "#503946"
+on_tertiary_container = "#d3c6aa"
+
+error = "#e67e80"
+on_error = "#1e2326"
+error_container = "#4c3743"
+on_error_container = "#ffdad6"
+
+surface = "#1e2326"
+surface_container_low = "#272e33"
+surface_container = "#2e383c"
+surface_container_high = "#414b50"
+surface_container_highest = "#4f585e"
+
+on_surface = "#d3c6aa"
+on_surface_variant = "#859289"
+
+outline_variant = "#859289"
+hover = "#4f6357"
+on_hover = "#d3c6aa"
+shadow = "#000000"
+scrim = "#000000"
+
+# Light — для Everforest Dark Hard не используется, оставлен для совместимости
+[light]
+primary = "#a7c080"
+on_primary = "#1e2326"
+primary_container = "#3a515d"
+on_primary_container = "#d3c6aa"
+
+secondary = "#7fbbb3"
+on_secondary = "#1e2326"
+secondary_container = "#414b50"
+on_secondary_container = "#d3c6aa"
+
+tertiary = "#d699b6"
+on_tertiary = "#1e2326"
+tertiary_container = "#503946"
+on_tertiary_container = "#d3c6aa"
+
+error = "#e67e80"
+on_error = "#1e2326"
+error_container = "#4c3743"
+on_error_container = "#ffdad6"
+
+surface = "#1e2326"
+surface_container_low = "#272e33"
+surface_container = "#2e383c"
+surface_container_high = "#414b50"
+surface_container_highest = "#4f585e"
+
+on_surface = "#d3c6aa"
+on_surface_variant = "#859289"
+
+outline_variant = "#859289"
+hover = "#4f6357"
+on_hover = "#d3c6aa"
+shadow = "#000000"
+scrim = "#000000"

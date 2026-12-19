@@ -35,6 +35,7 @@ hl.on("hyprland.start", function()
 	hl.exec_cmd("copyq --start-server")
 	hl.exec_cmd("gsr-ui")
 	hl.exec_cmd("/home/zxcSVO/zxcsvoDots/scripts/powerSupplyMonRefreshRate")
+	hl.exec_cmd("awww-daemon")
 end)
 
 -------------------------------
