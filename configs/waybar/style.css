@@ -65,6 +65,7 @@ window#waybar {
 #clock,
 #battery,
 #pulseaudio,
+#upower.mouse,
 #network {
   background-color: #272e33;
   border-style: solid;
@@ -107,6 +108,7 @@ window#waybar {
   color: #d699b9;
 }
 
+#upower.mouse,
 #battery {
   color: #a7c080;
   padding: 0 10px;
