@@ -176,7 +176,8 @@ hl.config({
 
 		follow_mouse = 1,
 
-		sensitivity = -0.8,
+		sensitivity = -0.27,
+		accel_profile = "flat",
 
 		touchpad = {
 			natural_scroll = true,
@@ -198,7 +199,7 @@ hl.gesture({
 
 hl.device({
 	name = "asuf1207:00-2808:0219-touchpad",
-	sensitivity = 0,
+	sensitivity = 0.3,
 })
 
 ---------------------
