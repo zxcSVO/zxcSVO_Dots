@@ -1,25 +1,27 @@
--- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
--- CONVERTED HYPRLAND CONFIG FROM .conf TO .lua          --
--- Based on your original hyprland.conf                   --
--- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
-
 ------------------
 ---- MONITORS ----
 ------------------
 
 hl.monitor({
-	output = "",
+	output = "eDP-1",
 	mode = "2560x1600@240",
-	position = "auto",
+	position = "0x0",
 	scale = 1.33,
+	disabled = true,
 })
 
+hl.monitor({
+	output = "HDMI-A-1",
+	mode = "preferred",
+	position = "auto",
+	scale = 1,
+	disabled = false,
+})
 ---------------------
 ---- MY PROGRAMS ----
 ---------------------
 
 local terminal = "kitty"
-local fileManager = "dolphin"
 local menu = 'rofi -show combi -combi-modes "drun,run"'
 local bar = "waybar"
 
@@ -48,7 +50,8 @@ hl.env("HYPRCURSOR_SIZE", "24")
 hl.env("LIBVA_DRIVER_NAME", "iHD")
 --hl.env("__GLX_VENDOR_LIBRARY_NAME", "nvidia")
 --hl.env("NVD_BACKEND", "direct")--
-hl.env("AQ_DRM_DEVICES", "/dev/dri/card1:/dev/dri/card2")
+hl.env("AQ_DRM_DEVICES", "/dev/dri/igpu:/dev/dri/dgpu")
+--hl.env("AQ_DRM_DEVICES", "/dev/dri/dgpu:/dev/dri/igpu")
 hl.env("XDG_SESSION_TYPE", "wayland")
 hl.env("XDG_CURRENT_DESKTOP", "Hyprland")
 hl.env("XDG_SESSION_DESKTOP", "Hyprland")
@@ -279,6 +282,9 @@ hl.bind(
 	"XF86Launch1",
 	hl.dsp.exec_cmd("wayfreeze --after-freeze-cmd 'grim -g \"$(slurp)\" - | wl-copy; killall wayfreeze'")
 )
+
+hl.bind("Print", hl.dsp.exec_cmd("wayfreeze --after-freeze-cmd 'grim -g \"$(slurp)\" - | wl-copy; killall wayfreeze'"))
+
 --hl.bind("XF86Launch1", hl.dsp.exec_cmd("grimblast --freeze copy area"))
 --hl.bind("XF86Launch1", hl.dsp.exec_cmd('grim -g "$(slurp)" - | wl-copy'))
 --hl.bind("XF86MonBrightnessUp", hl.dsp.exec_cmd("brightnessctl -e4 -n2 set 5%+"), { locked = true, repeating = true })

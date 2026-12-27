@@ -4,6 +4,7 @@ schema_version = 1
 directories_first = true
 group_by = "none"
 hidden_last = false
+preview_width = 208
 sort_by = "name"
 sort_descending = false
 view_mode = "list"

@@ -1,2 +1,6 @@
 configs/fish/fish_variables*
 configs/copyq/*.lock*
+configs/obs-studio/logs
+configs/obs-studio/profiler_data
+configs/obs-studio/updates
+configs/obs-studio/*.bak
